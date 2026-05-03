@@ -1,0 +1,13 @@
+Row1 cells[1] id: 0x1e014b128f0
+Row2 cells[1] id: 0x1e014b12bc0
+Row3 cells[1] id: 0x1e014b12c60
+Same R1-R2? True
+Same R1-R3? True
+
+Row1 cells[2] id: 0x1e014b12f80
+Row2 cells[2] id: 0x1e014b129e0
+Same R1-R2 col2? True
+
+Row1 cells[3] id: 0x1e014b12da0
+Row2 cells[3] id: 0x1e014b12f30
+Same R1-R2 col3? False

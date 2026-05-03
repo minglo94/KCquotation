@@ -1,0 +1,6 @@
+Para[9] label: '索取報價人 姓名   \t職級     \t簽署\t日期'
+Para[10] fill : '陳大文\t助理教席\t\t2026-05-03'
+Para[16] label: '科組負責人 姓名    \t職級 \t簽署\t日期'
+Para[17] fill : '李老師\t科主任\t\t2026-05-03'
+Para[36] label: '本表格填妥後交由校長/副校長批核。科組負責人保存副本，正本由校方保存。'
+Para[37] fill : 'This Form should be completed and forward to the Principal/V'
