@@ -12,7 +12,7 @@ from datetime import datetime
 from docx import Document
 
 # ── Constants ─────────────────────────────────────────────────────────────────
-CHECKED = '\uf0fe'    # Wingdings 2 checked checkbox (■✓)
+CHECKED = '\uf052'    # Wingdings 2 checked checkbox (■✓)
 UNCHECKED = '\uf0a3'  # Wingdings 2 empty checkbox (□)
 
 OUTPUT_DIR = os.path.join(os.path.dirname(__file__), 'output')
